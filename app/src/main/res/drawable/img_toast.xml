@@ -1,0 +1,117 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="330dp"
+    android:height="220dp"
+    android:viewportWidth="330"
+    android:viewportHeight="220">
+
+    <!-- Wooden Table Background -->
+    <path
+        android:fillColor="#F4ECE1"
+        android:pathData="M0,0 H330 V220 H0 Z" />
+    <path
+        android:strokeColor="#E3D7C5"
+        android:strokeWidth="1.5"
+        android:pathData="M0,55 H330 M0,110 H330 M0,165 H330" />
+
+    <!-- Round Wooden Tray -->
+    <!-- Outer Rim -->
+    <path
+        android:fillColor="#C68A53"
+        android:pathData="M165,15 C215,15 255,55 255,105 C255,155 215,195 165,195 C115,195 75,155 75,105 C75,55 115,15 165,15 Z" />
+    <!-- Inner Groove -->
+    <path
+        android:fillColor="#B27843"
+        android:pathData="M165,22 C210,22 247,59 247,105 C247,151 210,188 165,188 C120,188 83,151 83,105 C83,59 120,22 165,22 Z" />
+    <!-- Tray Surface -->
+    <path
+        android:fillColor="#D89D61"
+        android:pathData="M165,26 C207,26 242,61 242,105 C242,149 207,184 165,184 C123,184 88,149 88,105 C88,61 123,26 165,26 Z" />
+
+    <!-- Olives on Tray -->
+    <path
+        android:fillColor="#655D28"
+        android:pathData="M120,135 C125,135 128,140 128,145 C128,150 123,153 118,153 C113,153 110,148 110,143 C110,138 115,135 120,135 Z" />
+    <path
+        android:fillColor="#3E2D2B"
+        android:pathData="M132,142 C137,142 140,147 140,152 C140,157 135,160 130,160 C125,160 122,155 122,150 C122,145 127,142 132,142 Z" />
+
+    <!-- Lettuce Greens Top Sandwich -->
+    <path
+        android:fillColor="#689F38"
+        android:pathData="M125,70 Q135,62 145,72 T165,68 T185,75 T205,70 T215,85 L130,85 Z" />
+
+    <!-- Top Sandwich Triangle -->
+    <path
+        android:fillColor="#E3A857"
+        android:pathData="M135,78 L205,75 L160,35 Z" />
+    <!-- Crust -->
+    <path
+        android:fillColor="#9E6122"
+        android:pathData="M135,78 L160,35 L164,37 L139,80 Z" />
+    <!-- Grill Lines Top Sandwich -->
+    <path
+        android:strokeColor="#824C16"
+        android:strokeWidth="2.5"
+        android:pathData="M148,68 L162,50 M160,72 L174,54 M172,75 L186,58 M184,77 L198,62" />
+
+    <!-- Lettuce Greens Bottom Sandwich -->
+    <path
+        android:fillColor="#7CB342"
+        android:pathData="M135,120 Q145,112 155,122 T175,118 T195,125 T210,118 T220,132 L140,132 Z" />
+    <!-- Tomato Slice -->
+    <path
+        android:fillColor="#D32F2F"
+        android:pathData="M180,122 C188,122 192,128 190,132 C182,132 178,126 180,122 Z" />
+
+    <!-- Bottom Sandwich Triangle -->
+    <path
+        android:fillColor="#E8B062"
+        android:pathData="M145,125 L215,122 L170,82 Z" />
+    <!-- Crust -->
+    <path
+        android:fillColor="#9E6122"
+        android:pathData="M145,125 L170,82 L174,84 L149,127 Z" />
+    <!-- Grill Lines Bottom Sandwich -->
+    <path
+        android:strokeColor="#824C16"
+        android:strokeWidth="2.5"
+        android:pathData="M158,115 L172,97 M170,119 L184,101 M182,122 L196,105 M194,124 L208,109" />
+
+    <!-- Cutlery: Knife & Fork on the right -->
+    <!-- Knife -->
+    <path
+        android:fillColor="#CCCCCC"
+        android:pathData="M285,35 C287,35 289,80 286,120 L282,120 C280,80 283,35 285,35 Z" />
+    <path
+        android:fillColor="#5D4037"
+        android:pathData="M282,120 H286 V185 H282 Z" />
+    <path android:fillColor="#B0BEC5" android:pathData="M282.5,135 A1.5,1.5 0 1,0 285.5,135 A1.5,1.5 0 1,0 282.5,135 Z" />
+    <path android:fillColor="#B0BEC5" android:pathData="M282.5,165 A1.5,1.5 0 1,0 285.5,165 A1.5,1.5 0 1,0 282.5,165 Z" />
+
+    <!-- Fork -->
+    <path
+        android:fillColor="#B0BEC5"
+        android:pathData="M305,35 V70 H303 V35 H301 V70 H299 V35 H297 V70 Q297,85 301,95 V120 H303 V95 Q307,85 307,70 V35 Z" />
+    <path
+        android:fillColor="#5D4037"
+        android:pathData="M300,120 H304 V185 H300 Z" />
+    <path android:fillColor="#B0BEC5" android:pathData="M300.5,135 A1.5,1.5 0 1,0 303.5,135 A1.5,1.5 0 1,0 300.5,135 Z" />
+    <path android:fillColor="#B0BEC5" android:pathData="M300.5,165 A1.5,1.5 0 1,0 303.5,165 A1.5,1.5 0 1,0 300.5,165 Z" />
+
+    <!-- Hands holding tray (Left & Right) -->
+    <!-- Left Hand -->
+    <path
+        android:fillColor="#F1C27D"
+        android:pathData="M50,70 C60,65 75,70 78,85 L80,125 C75,140 60,145 50,140 Z" />
+    <path
+        android:fillColor="#E0AC69"
+        android:pathData="M78,85 C82,95 82,115 80,125 L75,123 C77,113 77,97 74,87 Z" />
+
+    <!-- Right Hand -->
+    <path
+        android:fillColor="#F1C27D"
+        android:pathData="M280,70 C270,65 255,70 252,85 L250,125 C255,140 270,145 280,140 Z" />
+    <path
+        android:fillColor="#E0AC69"
+        android:pathData="M252,85 C248,95 248,115 250,125 L255,123 C253,113 253,97 256,87 Z" />
+</vector>

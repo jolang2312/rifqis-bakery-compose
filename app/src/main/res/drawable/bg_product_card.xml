@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="16dp"
+    android:background="@drawable/bg_product_card"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Nama & Harga Produk -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Blueberry"
+            android:textColor="#1C1B1F"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:layout_marginBottom="12dp"
+            android:text="Rp. 100000"
+            android:textColor="#757575"
+            android:textSize="13sp" />
+
+        <!-- Gambar Produk -->
+        <ImageView
+            android:layout_width="160dp"
+            android:layout_height="110dp"
+            android:layout_gravity="center_horizontal"
+            android:scaleType="fitCenter"
+            android:src="@drawable/icon_login" />
+    </LinearLayout>
+
+    <!-- Tombol Ungu Keranjang (Add to Cart) di Atas Kanan -->
+    <ImageView
+        android:layout_width="42dp"
+        android:layout_height="42dp"
+        android:layout_gravity="end|top"
+        android:background="@drawable/bg_circle_purple"
+        android:contentDescription="Add to cart"
+        android:padding="10dp"
+        android:src="@drawable/ic_cart" />
+
+</FrameLayout>
